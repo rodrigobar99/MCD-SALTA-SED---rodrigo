@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+sed_mcp/__init__.py
+sed_mcp/__main__.py
+sed_mcp/auth.py
+sed_mcp/client.py
+sed_mcp/server.py
+sed_mcp/servicio.py
+sed_mcp/store.py
+sed_mcp.egg-info/PKG-INFO
+sed_mcp.egg-info/SOURCES.txt
+sed_mcp.egg-info/dependency_links.txt
+sed_mcp.egg-info/entry_points.txt
+sed_mcp.egg-info/requires.txt
+sed_mcp.egg-info/top_level.txt
+tests/test_offline.py
